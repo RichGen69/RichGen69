@@ -1,0 +1,23 @@
+# Rich Gang AI Productions
+
+Independent AI character platform studio founded by **Richard Lambeth, Founder & CEO**, in Huffman, Texas.
+
+We build original multi-agent character worlds: casts with their own selves, voices, memories, and relationships, governed by a written charter and honest engineering labels — what is live says live, what is not connected says NOT CONNECTED.
+
+## Flagship builds
+
+- **JEET WICK: The Chosen Wick AI** — nine-chamber intelligence platform (Core chat + memory, Creative Autonomy, Lost-Language Engine, WICK Ethos, Creative Director, Phone Control policy engine, Hybrid offline/online design). Public demo: https://muse.ai/s/jeet-wick-demo-xnv6xkstuxdjd1/kiRb6hHNRP7lMxIKRUdgkMvN2SY5jv4mPN8aIQK5wCA
+- **RICH GANG: THE ROOM** — AI character franchise world: 21 minds (14 Room cast + 7 Night Crew), each with a self and an audible voice, live scenes, ledger, and charter containment. Public demo (18+): https://muse.ai/s/rich-gang-the-room-demo-kb6xhudxrxauxyxo/A9lFQj69_DMkAHQ6RWVci3zGCsFVhYMtJkUqEX_5YuU
+- **Collective Council** — 13-seat deliberation council; Freddy convenes, every seat speaks in its own voice, Prime delivers the verdict.
+- **Rich Gang AI app** — Flutter/Dart + Rust on-device core, 49-character roster (pre-release; no APK yet, not device-verified).
+- **WICK Settings Gateway** — governed agent-to-Android-settings doorway with capability tokens, approvals, and hash-chained audit (25/25 tests, mock device).
+
+## Code
+
+Public for inspection before purchase. Public viewing is not a license: no repository carries an open-source license, and viewing grants no rights to use, copy, modify, or commercialise.
+
+## For sale
+
+Rich Gang AI IP & code — $10,000 cash flat, no earnout (Vertos Market). Pre-revenue, $0 sales — full disclosures in the listing. Contact: 33richchosen@gmail.com
+
+*"I wasn't meant to build a chatbot — I was meant to build thrones."*
