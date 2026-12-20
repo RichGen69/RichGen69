@@ -12,6 +12,19 @@ We build original multi-agent character worlds: casts with their own selves, voi
 - **Rich Gang AI app** — Flutter/Dart + Rust on-device core, 49-character roster (pre-release; no APK yet, not device-verified).
 - **WICK Settings Gateway** — governed agent-to-Android-settings doorway with capability tokens, approvals, and hash-chained audit (25/25 tests, mock device).
 
+
+## Latest projects (December 2026)
+
+- **Rich Gang Wick** — public demo (18+ gate): https://muse.ai/s/rich-gang-wick-demo-xcxg6xhyntwjx0xw/sMpkmhdJNQXHgefXaL5jTAk8Q0PayRBupZBgby_Fz_E
+- **Collective Council** — $25,000 cash flat, either/or with the IP sale; no public demo link published.
+- **Rich Gang AI app** — Flutter tests 154/154, 49-character roster, pre-release (no APK, not device-verified).
+- **API Key Vaults + WICK OS token minter** — internal wiring, dry-run; provider-live NOT CONNECTED until keys + verified handshake.
+- Founder page: https://rich-gang-ai.vercel.app/founder.html · Showcase: https://rich-gang-ai.vercel.app/showcase.html
+
+## Latest music
+
+Richard Lambeth's latest songs drop on Instagram [@33richchosen](https://www.instagram.com/33richchosen/). Recent verified release post: [“COMPANY AND KIN” (December 3, 2026)](https://www.threads.com/@33richchosen/post/Dgf06E2jiD0).
+
 ## Code
 
 Public for inspection before purchase. Public viewing is not a license: no repository carries an open-source license, and viewing grants no rights to use, copy, modify, or commercialise.
