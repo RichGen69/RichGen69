@@ -23,7 +23,7 @@ We build original multi-agent character worlds: casts with their own selves, voi
 
 ## Latest music
 
-Richard Lambeth's latest songs drop on Instagram [@33richchosen](https://www.instagram.com/33richchosen/). Recent verified release post: [“COMPANY AND KIN” (December 3, 2026)](https://www.threads.com/@33richchosen/post/Dgf06E2jiD0).
+Richard Lambeth's latest songs drop on Instagram [@33richchosen](https://www.instagram.com/33richchosen/). Latest songs drop on Facebook: [“MY MINIATURE FATE” (November 27, 2026)](https://www.facebook.com/reel/28808328805510897/). Recent verified release post: [“COMPANY AND KIN” (December 3, 2026)](https://www.threads.com/@33richchosen/post/Dgf06E2jiD0).
 
 ## Code
 
